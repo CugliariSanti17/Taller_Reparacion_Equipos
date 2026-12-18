@@ -18,7 +18,7 @@ public class App {
         /* PruebasAceptacion.prueba3(); */
 
         //PRUEBA DE ACEPTACION 4: ✅✅
-        //PruebasAceptacion.prueba4();
+        /* PruebasAceptacion.prueba4(); */
 
         //PRUEBA DE ACEPTACION 5: ✅✅
         /* PruebasAceptacion.prueba5(); */
@@ -27,13 +27,13 @@ public class App {
         /* PruebasAceptacion.prueba6(); */
 
         //PRUEBA DE ACEPTACION 7: ✅✅
-        /* PruebasAceptacion.prueba7(); */
+        /* PruebasAceptacion.prueba7(); */ 
 
         //PRUEBA DE ACEPTACION 8: ✅✅
         /* PruebasAceptacion.prueba8(); */
 
         //CONSULTA 1:
-        //ConsultasRequeridas.consulta1();
+        /* ConsultasRequeridas.consulta1(); */
 
         //CONSULTA 2:
         /* ConsultasRequeridas.consulta2(); */

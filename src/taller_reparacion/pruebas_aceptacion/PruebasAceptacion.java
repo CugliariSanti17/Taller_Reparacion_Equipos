@@ -24,9 +24,9 @@ public class PruebasAceptacion {
             ArrayList<DetallePresupuesto> detalle = new ArrayList<>();
             detalle.add(new DetallePresupuesto(repuesto, 2));
 
-            orden.emitirPresupuesto(50, detalle, LocalDate.of(2026, 11, 26));
+            orden.emitirPresupuesto(50, detalle, LocalDate.of(2027, 12, 18));
 
-            orden.aprobarOrden(LocalDate.of(2026, 11, 26));
+            orden.aprobarOrden(LocalDate.of(2027, 12, 18));
 
             System.out.println("-------------REPUESTO---------------");
             System.out.println(repuesto.toString());
@@ -34,7 +34,7 @@ public class PruebasAceptacion {
             System.out.println(orden.toString());
             System.out.println("-----------------------------");
 
-            orden.entregarOrden(LocalDate.of(2026, 11, 26));
+            orden.entregarOrden(LocalDate.of(2027, 12, 18));
 
             System.out.println("------------REPUESTO-------------");
             System.out.println(repuesto.toString());
@@ -60,9 +60,9 @@ public class PruebasAceptacion {
             ArrayList<DetallePresupuesto> detalle = new ArrayList<>();
             detalle.add(new DetallePresupuesto(repuesto, 1));
 
-            orden.emitirPresupuesto(50, detalle, LocalDate.of(2026, 11, 26));
+            orden.emitirPresupuesto(50, detalle, LocalDate.of(2027, 12, 18));
 
-            orden.aprobarOrden(LocalDate.of(2026, 11, 26));
+            orden.aprobarOrden(LocalDate.of(2027, 12, 18));
 
             System.out.println("-------------REPUESTO---------------");
             System.out.println(repuesto.toString());
@@ -99,7 +99,7 @@ public class PruebasAceptacion {
             ArrayList<DetallePresupuesto> detalle = new ArrayList<>();
             detalle.add(new DetallePresupuesto(repuesto, 1));
 
-            orden.emitirPresupuesto(50, detalle, LocalDate.of(2026, 11, 26));
+            orden.emitirPresupuesto(50, detalle, LocalDate.of(2027, 12, 18));
 
             //MOSTRAR ORDEN
             System.out.println("--------------ORDEN--------------");
@@ -107,7 +107,7 @@ public class PruebasAceptacion {
             System.out.println("-----------------------------");
 
             //CAMBIO DE PRECIO - MANTIENE PRESUPUESTO ORIGINAL
-            taller.modificarRepuesto(1, "Pantalla LED", new BigDecimal("9000"));
+            taller.modificarRepuesto(50, "Pantalla LED", new BigDecimal("9000"));
 
             System.out.println("Verificamos que el presupuesto mantiene su precio anterior despues del cambio.\n");
             System.out.println("-------------REPUESTO---------------");
@@ -135,7 +135,7 @@ public class PruebasAceptacion {
             ArrayList<DetallePresupuesto> detalle = new ArrayList<>();
             detalle.add(new DetallePresupuesto(repuesto, 6));
 
-            orden.emitirPresupuesto(1, detalle, LocalDate.of(2026, 11, 26));
+            orden.emitirPresupuesto(1, detalle, LocalDate.of(2027, 12, 18));
             
             System.out.println("Verificamos que nos deje presupuestar aunque no nos alcance el stock \n");
             System.out.println("--------------ORDEN--------------");
@@ -145,7 +145,7 @@ public class PruebasAceptacion {
             System.out.println("Aprobamos orden para que nos tire el error de falta de stock: ");
 
             try {
-                orden.aprobarOrden(LocalDate.of(2026, 11, 26));
+                orden.aprobarOrden(LocalDate.of(2027, 12, 18));
             } catch (Exception e) {
                 System.out.println("Error: " + e.getMessage());
             }
@@ -161,20 +161,20 @@ public class PruebasAceptacion {
             System.out.println("\n Verificamos el mismo error pero con varios repuestos: ");
 
             Equipo equipo2 = new Equipo(2450, "LENOVO", "MC5-S");
-            Orden orden2 = taller.crearOrden(40, cliente, tecnico, equipo2, "La pantalla no se ve bien y fallas en los componentes", modalidadEstandar);
-            Repuesto repuesto2 = taller.crearRepuesto(50, "CABLE", new BigDecimal("5000"), 2);
-            Repuesto repuesto3 = taller.crearRepuesto(51, "PLACA MADRE", new BigDecimal("15000"), 1);
+            Orden orden2 = taller.crearOrden(60, cliente, tecnico, equipo2, "La pantalla no se ve bien y fallas en los componentes", modalidadEstandar);
+            Repuesto repuesto2 = taller.crearRepuesto(60, "CABLE", new BigDecimal("5000"), 2);
+            Repuesto repuesto3 = taller.crearRepuesto(61, "PLACA MADRE", new BigDecimal("15000"), 1);
             ArrayList<DetallePresupuesto> detalle2 = new ArrayList<>();
             detalle2.add(new DetallePresupuesto(repuesto, 2));
             detalle2.add(new DetallePresupuesto(repuesto2, 2));
             detalle2.add(new DetallePresupuesto(repuesto3, 2));
 
-            orden2.emitirPresupuesto(1, detalle2, LocalDate.of(2026, 11, 26));
+            orden2.emitirPresupuesto(1, detalle2, LocalDate.of(2027, 12, 18));
 
             //CHEQUEAMOS QUE TIRA ERROR POR FALTA DE STOCK DE LA PLACA MADRE
             System.out.println("Chequeamos que se captura el error por falta de stock de la placa madre:");
             try {
-                orden2.aprobarOrden(LocalDate.of(2026, 11, 26));
+                orden2.aprobarOrden(LocalDate.of(2027, 12, 18));
             } catch (Exception e) {
                 System.out.println("Error: " + e.getMessage());
             }
@@ -204,9 +204,9 @@ public class PruebasAceptacion {
             ArrayList<DetallePresupuesto> detalle = new ArrayList<>();
             detalle.add(new DetallePresupuesto(repuesto, 2));
 
-            orden.emitirPresupuesto(50, detalle, LocalDate.of(2026, 11, 26));
+            orden.emitirPresupuesto(50, detalle, LocalDate.of(2027, 12, 18));
 
-            orden.aprobarOrden(LocalDate.of(2026, 11, 26));
+            orden.aprobarOrden(LocalDate.of(2027, 12, 18));
 
             //Verificar que se descontaron 2 pantallas del stock
             System.out.println("\n Verificamos que se descontó el stock y quedó en 3: \n");
@@ -218,7 +218,7 @@ public class PruebasAceptacion {
             System.out.println("\nSe cancela la orden y el stock vuelve a ser 5: ");
 
             MotivoCancelacion motivoCancelacion = MotivoCancelacion.FALTA_PAGO;
-            taller.cancelarOrden(1, motivoCancelacion, LocalDate.of(2026, 11, 26));
+            taller.cancelarOrden(40, motivoCancelacion, LocalDate.of(2027, 12, 18));
 
             System.out.println("-------------REPUESTO-------------");
             System.out.println(repuesto.toString());
@@ -226,7 +226,7 @@ public class PruebasAceptacion {
             
             System.out.println("\n Verificamos que no nos deje cancelar dos veces una misma orden: ");
             try {
-                orden.cancelarOrden(motivoCancelacion, LocalDate.of(2026, 11, 26));
+                orden.cancelarOrden(motivoCancelacion, LocalDate.of(2027, 12, 18));
             } catch (Exception e) {
                 System.out.println("Error: " + e.getMessage());
             }
@@ -273,7 +273,7 @@ public class PruebasAceptacion {
             System.out.println("\n Cancelamos la primer orden e ingresamos nuevamente la segunda con el mismo equipo:");
             
             MotivoCancelacion motivoCancelacion = MotivoCancelacion.OTRO;
-            taller.cancelarOrden(1, motivoCancelacion, LocalDate.of(2026, 11, 26));
+            taller.cancelarOrden(50, motivoCancelacion, LocalDate.of(2027, 12, 18));
 
             System.out.println("--------------ORDEN--------------");
             System.out.println(orden.toString());
@@ -308,7 +308,7 @@ public class PruebasAceptacion {
             ArrayList<DetallePresupuesto> detalle = new ArrayList<>();
             detalle.add(new DetallePresupuesto(repuesto, 1));
 
-            orden.emitirPresupuesto(50, detalle, LocalDate.of(2026, 11, 26));
+            orden.emitirPresupuesto(50, detalle, LocalDate.of(2027, 12, 18));
 
             System.out.println("Presupuestamos una orden: ");
 
@@ -319,7 +319,7 @@ public class PruebasAceptacion {
             //ENTREGAMOS UNA ORDEN PRESUPUESTADA Y NO VA A DEJAR
             System.out.println("Capturamos error de entrega de una orden PRESUPUESTADA: ");
             try {
-                orden.entregarOrden(LocalDate.of(2026,11, 26));
+                orden.entregarOrden(LocalDate.of(2027,12, 18));
             } catch (Exception e) {
                 System.out.println("Error: " + e.getMessage());
             }
@@ -360,7 +360,7 @@ public class PruebasAceptacion {
             detalle.add(new DetallePresupuesto(repuesto, 1));
 
             //PRESUPUESTAMOS ORDEN
-            orden.emitirPresupuesto(50, detalle, LocalDate.of(2026, 11, 26));
+            orden.emitirPresupuesto(50, detalle, LocalDate.of(2027, 12, 18));
 
             System.out.println("\n Presupuestamos una orden: \n");
 
@@ -370,7 +370,7 @@ public class PruebasAceptacion {
 
             System.out.println("Damos de baja el repuesto que incluye la orden: ");
 
-            taller.eliminarRepuesto(1);
+            taller.eliminarRepuesto(50);
 
             System.out.println("-------------REPUESTO-------------");
             System.out.println(repuesto.toString());
@@ -378,7 +378,7 @@ public class PruebasAceptacion {
 
             System.out.println("\n Capturamos el error de aprobar una orden con un repuesto inactivo: \n");
             try {
-                orden.aprobarOrden(LocalDate.of(2026, 11, 26));
+                orden.aprobarOrden(LocalDate.of(2027, 12, 18));
             } catch (Exception e) {
                 System.out.println("Error: " + e.getMessage());
             }

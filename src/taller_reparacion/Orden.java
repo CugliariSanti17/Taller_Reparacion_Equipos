@@ -30,6 +30,7 @@ public class Orden {
             throw new IllegalArgumentException("Todos los campos deben ser completos."); 
         }
 
+        this.id = id;
         this.cliente = cliente;
         this.tecnico = tecnico;
         this.fechaIngreso = LocalDate.now();
